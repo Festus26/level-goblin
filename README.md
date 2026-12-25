@@ -34,7 +34,7 @@ For local multiplayer, run the Worker with `--var ALLOWED_ORIGINS:http://localho
 
 ## Renaming
 
-If the name changes, update `SITE_NAME` in `web/src/config.ts`, the manifest in `web/vite.config.ts`, the title in `web/index.html`, `web/public/CNAME`, and `ALLOWED_ORIGINS` in `worker/wrangler.jsonc`.
+If the name changes, update `SITE_NAME` in `web/src/config.ts`, the manifest in `web/vite.config.ts`, the titles in `web/index.html` and `web/support/index.html`, `web/public/CNAME`, and `ALLOWED_ORIGINS` in `worker/wrangler.jsonc`.
 
 ## Originality
 

@@ -9,9 +9,11 @@ import { JoinSession } from './screens/JoinSession.tsx';
 import { LocalTable } from './screens/LocalTable.tsx';
 import { OnlineTable } from './screens/OnlineTable.tsx';
 import { Setup } from './screens/Setup.tsx';
+import { Support } from './screens/Support.tsx';
 
 type Screen =
   | { name: 'home' }
+  | { name: 'support' }
   | { name: 'setup' }
   | { name: 'localTable' }
   | { name: 'create' }
@@ -19,6 +21,7 @@ type Screen =
   | { name: 'onlineTable'; code: string; showInvite: boolean };
 
 function initialScreen(): Screen {
+  if (/^\/support\/?$/.test(window.location.pathname)) return { name: 'support' };
   const code = normalizeSessionCode(new URLSearchParams(window.location.search).get('join'));
   if (!code) return { name: 'home' };
   return getSeat(code)
@@ -42,6 +45,8 @@ export function App() {
   }
 
   switch (screen.name) {
+    case 'support':
+      return <Support />;
     case 'setup':
       return (
         <Setup

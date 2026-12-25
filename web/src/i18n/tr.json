@@ -156,5 +156,20 @@
   "class.druid": "Druid",
   "class.chef": "Aşçı",
   "class.noble": "Soylu",
-  "class.ninja": "Ninja"
+  "class.ninja": "Ninja",
+  "support.link": "Destek ol",
+  "support.title": "{site} projesine destek ol",
+  "support.lead": "{site} küçük bir hayran projesidir. Bütün özellikler ücretsizdir ve reklam yoktur. Seviyorsan, küçük bir destek böyle kalmasına yardım eder.",
+  "support.tip": "Bize bir kahve ısmarla",
+  "support.payment": "Ödemeyi yürüten Buy Me a Coffee sitesi açılır. {site} kart bilgilerini hiç görmez.",
+  "support.usesTitle": "Neye yarar",
+  "support.usesAddress": "Sitenin web adresine.",
+  "support.usesTime": "Yeni portreler çizmeye ve özellikler eklemeye ayrılan zamana.",
+  "support.changesTitle": "Oyunda ne değişir",
+  "support.changes": "Hiçbir şey. Destek bir teşekkürdür, satın alma değildir: herkes aynı özellikleri ve aynı portreleri kullanır.",
+  "support.otherTitle": "Başka nasıl yardım edebilirsin",
+  "support.otherPlay": "Bir sonraki oyun gecende kullan.",
+  "support.otherShare": "Skoru hâlâ kâğıda yazan arkadaşına gönder.",
+  "support.enjoying": "{site} hoşuna gitti mi?",
+  "support.help": "Ücretsiz kalmasına yardım et"
 }

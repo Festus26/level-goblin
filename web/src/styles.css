@@ -32,6 +32,7 @@ h1, h2, h3, p { margin: 0; font-weight: 800; }
 p { font-weight: 600; }
 h1 { font-size: 2.5rem; line-height: 1.1; }
 h2 { font-size: 1.5rem; }
+a { color: inherit; }
 img { display: block; flex: none; user-select: none; }
 
 .visually-hidden {
@@ -55,7 +56,9 @@ img { display: block; flex: none; user-select: none; }
 .home { align-items: stretch; min-height: 100dvh; justify-content: center; text-align: center; }
 .home-art { align-self: center; }
 .home footer { color: var(--text-dim); font-size: 0.85rem; }
-.home .segmented { align-self: center; }
+.home footer a { display: flex; align-items: center; justify-content: center; width: fit-content; min-height: 44px; margin: 0 auto; padding: 0 12px; }
+.home .segmented, .support .segmented { align-self: center; }
+.support h1, .support h1 + p { text-align: center; text-wrap: balance; }
 
 button, input, select { font: inherit; color: inherit; }
 
@@ -71,6 +74,7 @@ button, input, select { font: inherit; color: inherit; }
   background: var(--surface);
   box-shadow: var(--lip-button);
   font-weight: 800;
+  text-decoration: none;
   cursor: pointer;
 }
 .button:active:not(:disabled) { transform: translateY(4px); box-shadow: none; }
@@ -180,7 +184,7 @@ input, select {
 .turn-bar strong { flex: 1; min-width: 0; font-weight: 800; overflow-wrap: anywhere; }
 .turn-bar .button { align-self: center; padding-left: 8px; white-space: nowrap; }
 
-.player-card {
+.player-card, .panel {
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -190,6 +194,7 @@ input, select {
   background: var(--surface);
   box-shadow: var(--lip-card);
 }
+.panel ul { display: flex; flex-direction: column; gap: 4px; margin: 0; padding-left: 20px; }
 .player-card[data-turn='true'] { background: var(--gold-tint); }
 .player-card[data-color='gold'] { --player: #c9921a; }
 .player-card[data-color='red'] { --player: #c0392b; }

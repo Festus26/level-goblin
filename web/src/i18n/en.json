@@ -156,5 +156,20 @@
   "class.druid": "Druid",
   "class.chef": "Chef",
   "class.noble": "Noble",
-  "class.ninja": "Ninja"
+  "class.ninja": "Ninja",
+  "support.link": "Support",
+  "support.title": "Support {site}",
+  "support.lead": "{site} is a small fan project. Every feature is free, and there are no ads. If you enjoy it, a tip helps to keep it that way.",
+  "support.tip": "Buy us a coffee",
+  "support.payment": "Opens Buy Me a Coffee, which handles the payment. {site} never sees your card.",
+  "support.usesTitle": "What it helps with",
+  "support.usesAddress": "The site's web address.",
+  "support.usesTime": "Time to draw new portraits and add features.",
+  "support.changesTitle": "What it changes in the game",
+  "support.changes": "Nothing. A tip is a thank-you, not a purchase: everyone gets the same tracker and the same portraits.",
+  "support.otherTitle": "Other ways to help",
+  "support.otherPlay": "Use it at your next game night.",
+  "support.otherShare": "Send it to the friend who still keeps score on paper.",
+  "support.enjoying": "Enjoying {site}?",
+  "support.help": "Help keep it free"
 }

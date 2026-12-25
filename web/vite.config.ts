@@ -5,6 +5,7 @@ import { VitePWA } from 'vite-plugin-pwa';
 export default defineConfig({
   // Portraits load as separate files, so 180 drawings don't swell the main script.
   build: {
+    rolldownOptions: { input: ['index.html', 'support/index.html'] },
     assetsInlineLimit: (file) => (file.includes('/art/avatars/') ? false : undefined),
   },
   plugins: [

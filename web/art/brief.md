@@ -56,6 +56,7 @@ Phones first, 360-430 px wide, and it must also work on tablets and desktops. To
 | Fight | arguing over a monster | show who is winning | 1 s | both totals, the result |
 | Log | checking for cheating | show who changed what | 5 s | latest changes, undo |
 | Settings | fixing something | stay out of the way | 5 s | players, end game |
+| Support | thinking of leaving a tip | be honest and never push | 5 s | the tip button, that it changes nothing |
 
 ## Originality
 No publisher art, characters, card names or card text. Nothing imitating any game's card illustrations.

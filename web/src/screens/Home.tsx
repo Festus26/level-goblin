@@ -86,7 +86,10 @@ export function Home({
         {t('home.newGame')}
       </button>
       <LanguagePicker />
-      <footer>{t('disclaimer')}</footer>
+      <footer>
+        {t('disclaimer')}
+        <a href="/support/">{t('support.link')}</a>
+      </footer>
     </main>
   );
 }
